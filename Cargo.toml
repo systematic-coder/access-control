@@ -4,14 +4,14 @@ version = "0.2.0"
 edition = "2021"
 rust-version = "1.89"
 publish = false
-repository = "https://github.com/qtpi-bonding/access-control"
+repository = "https://github.com/systematic-coder/access-control"
 description = "Typed allow/deny/ask decisions with ranked reasons, and grants that only a successful check can mint"
 
 [features]
 testing = []
 
 [dependencies]
-coded-error = { git = "https://github.com/qtpi-bonding/coded-error.git", rev = "de21d22e31baff78eae7d4ca817b87430bff1f81", default-features = false }
+coded-error = { git = "https://github.com/systematic-coder/coded-error.git", rev = "390ba468540b62e1e90a3dce76dfa0dbcf44fee4", default-features = false }
 
 [dev-dependencies]
 trybuild = "1"
